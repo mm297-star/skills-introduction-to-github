@@ -1,7 +1,1 @@
-echo "# skills-introduction-to-github" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/mm297-star/skills-introduction-to-github.git
-git push -u origin main
+Welcome to my GitHub profile!
